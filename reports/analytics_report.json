@@ -1,24 +1,24 @@
 {
-  "timestamp": "2026-12-05T21:46:14.545523+00:00",
+  "timestamp": "2026-12-06T03:00:24.072642+00:00",
   "metrics": {
-    "total": 566,
-    "pings_count": 566,
+    "total": 569,
+    "pings_count": 569,
     "median_ping": 0.091,
     "mean_ping": 0.092,
     "stdev_ping": 0.038,
     "good_thr": 0.091,
     "bad_thr": 0.227,
-    "good": 293,
-    "medium": 273,
+    "good": 287,
+    "medium": 282,
     "bad": 0,
     "regions": {
-      "eu": 408,
+      "eu": 411,
       "us": 115,
       "ru": 34,
       "asia": 9
     },
     "types": {
-      "mtproto": 566
+      "mtproto": 569
     }
   },
   "recommendations": {
@@ -28,7 +28,7 @@
     "current_avg_ping": 0.092,
     "current_median_ping": 0.091,
     "current_stdev_ping": 0.038,
-    "total_proxies": 566,
+    "total_proxies": 569,
     "trend_median_ping": 0.0,
     "trend_direction": "stable"
   },
@@ -46,20 +46,20 @@
         "precision": 1.0,
         "recall": 1.0,
         "f1-score": 1.0,
-        "support": 485.0
+        "support": 488.0
       },
       "accuracy": 1.0,
       "macro avg": {
         "precision": 1.0,
         "recall": 1.0,
         "f1-score": 1.0,
-        "support": 566.0
+        "support": 569.0
       },
       "weighted avg": {
         "precision": 1.0,
         "recall": 1.0,
         "f1-score": 1.0,
-        "support": 566.0
+        "support": 569.0
       }
     },
     "threshold": 0.1365
